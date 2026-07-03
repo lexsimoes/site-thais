@@ -1,3 +1,6 @@
 # Ignore large raw image assets (all images are embedded as Base64 in index.html)
 images/
 .DS_Store
+
+# Local Netlify folder
+.netlify
