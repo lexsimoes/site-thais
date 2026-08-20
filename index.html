@@ -640,7 +640,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
       <li><a href="#how">How It Works</a></li>
       <li><a href="#results">Results</a></li>
       <li><a href="#pricing">Packages</a></li>
-      <li><a class="nav-cta" href="#contact">Free Assessment</a></li>
+      <li><a class="nav-cta" href="#contact">Get Started</a></li>
     </ul>
   </div>
 </nav>
@@ -875,15 +875,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
       <h2>Credentials &amp; Certifications</h2>
     </div>
     <div class="cert-grid">
-      <div class="cert-card reveal" style="cursor: pointer;" onclick="openCertModal('Certificados/Copy%20of%20Copy%20of%20Certificado%20Personal%20Trainer%20NASM.pdf')">
+      <div class="cert-card reveal" style="cursor: pointer;" onclick="openCertModal('Certificados/cert-nasm.png')">
         <h3>NASM Certified Personal Trainer</h3>
         <p class="detail">National Academy of Sports Medicine</p>
       </div>
-      <div class="cert-card reveal" style="transition-delay: 0.1s; cursor: pointer;" onclick="openCertModal('Certificados/Copy%20of%20certificado%20nutrition%20coach.pdf')">
+      <div class="cert-card reveal" style="transition-delay: 0.1s; cursor: pointer;" onclick="openCertModal('Certificados/cert-nutrition.png')">
         <h3>Certified Nutrition Coach</h3>
         <p class="detail">Specialized Coaching</p>
       </div>
-      <div class="cert-card reveal" style="transition-delay: 0.2s; cursor: pointer;" onclick="openCertModal('Certificados/Copy%20of%20Certificado%20Corrective%20exercise.pdf')">
+      <div class="cert-card reveal" style="transition-delay: 0.2s; cursor: pointer;" onclick="openCertModal('Certificados/cert-corrective.png')">
         <h3>Corrective Exercise Specialist</h3>
         <p class="detail">Specialized Coaching</p>
       </div>
@@ -1062,12 +1062,12 @@ if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){ restart(); }
   });
 </script>
 <!-- Certificate Modal -->
-<dialog id="cert-modal" class="booking-modal" style="max-width: 900px; width: 90%; padding: 1.5rem; text-align: center; height: 80vh;">
+<dialog id="cert-modal" class="booking-modal" style="max-width: 800px; padding: 1.5rem; text-align: center;">
   <div class="modal-header" style="margin-bottom: 1rem;">
     <button class="close-btn" aria-label="Close modal" formmethod="dialog" form="cert-close-form">&times;</button>
   </div>
-  <div class="modal-body" style="padding: 0; height: calc(100% - 3rem);">
-    <iframe id="cert-modal-iframe" src="" style="width: 100%; height: 100%; border: none; border-radius: 8px;"></iframe>
+  <div class="modal-body" style="padding: 0;">
+    <img id="cert-modal-img" src="" alt="Certificate" style="max-width: 100%; height: auto; border-radius: 8px;" />
   </div>
   <form id="cert-close-form" method="dialog"></form>
 </dialog>
@@ -1075,10 +1075,10 @@ if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){ restart(); }
 <script>
   // Cert Modal Logic
   const certDialog = document.getElementById("cert-modal");
-  const certIframe = document.getElementById("cert-modal-iframe");
+  const certImg = document.getElementById("cert-modal-img");
   
-  function openCertModal(pdfSrc) {
-    certIframe.src = pdfSrc;
+  function openCertModal(imageSrc) {
+    certImg.src = imageSrc;
     certDialog.showModal();
   }
 
